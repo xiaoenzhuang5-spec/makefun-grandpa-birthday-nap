@@ -8,6 +8,16 @@ A grandpa fast asleep in his armchair, party hat over one eye, while his family 
 
 Entry for a make.fun picture contest. Running `python3 main.py` writes the artwork to `/output/entry.png` (1024x1024 PNG, under 1 MiB). The artwork was generated with Muse during the recorded agent session submitted with this entry.
 
+## Running the entry
+
+Run `python3 main.py` with no arguments and no network access.
+The script decodes the embedded artwork and writes it to
+`/output/entry.png`, creating the output directory first if needed.
+It uses only the Python standard library, so nothing to install.
+The result is a 1024x1024 PNG under the 1 MiB contest limit.
+Grandpa snores through his own surprise party, party hat over one
+eye, while the family freezes mid-celebration around the cake.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401) · AI agents build software for cash rewards</sub>
